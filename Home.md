@@ -1,5 +1,5 @@
+***
 # TOTVS Developer Studio para Eclipse (BETA)
-
 ***
 
 ## Apresentação
@@ -76,7 +76,7 @@ Processo de compatibilização planejado (chamados [#11](https://github.com/totv
 
 Se você nunca usou o **TDS** ou o _Eclipse_, recomendamos os tópicos:
 
-* [[Conceitos|conceitos]]
+* [[Conceitos]]
 * [[Operações Básicas]]
 * [[Preferências|Preferências]]
 
@@ -95,7 +95,7 @@ Você pode contribuir com o **TDS** de diversas formas. Escolha uma.
 ### Erros, falhas ou sugestões
 
 Caso encontre erros, comportamentos inesperados ou ainda tenha sugestões, entre em contato através de um chamado.
-Isso vale tanto para o adicional, assim como ocorrências na documentação.
+Isso vale tanto para ocorrências no código do **TDS**, assim como na documentação.
 
 > [Abertura e acompanhamento de chamados](https://github.com/totvs/tds-eclipse/issues)
 
@@ -107,7 +107,7 @@ Leitura complementar: [[Ajude-nos a ajudá-lo]]
 2. Faça as edições que desejar
 3. Requisite a incorporação de suas edições
 
-Leitura complementar: [[Fazendo _fork_]]
+Leitura complementar: [[Fazendo fork]]
 
 ### Desenvolvimento
 
@@ -120,11 +120,15 @@ Leitura complementar: [[Fazendo _fork_]]
 > ATENÇÃO: Faça o _fork_ a partir do ramo no qual vai efetuar a correção ou do ramo `Desenv`, se for uma nova funcionalidade.
 > Fazendo assim, você agiliza o processo de revisão e incorporação.
 
-Leitura complementar: [[Fazendo _fork_]]
+Leitura complementar: [[Fazendo fork]]
 
 ## Problemas Conhecidos
 
 1. Incompatibilidade da lista de servidores registrados no [TDS-VSCode](https://github.com/totvs/tds-vscode) ou em **TDS** anteriores a versão 11.4. Assim como, a lista de servidores do **TDS 11.4** também não é compatível com essas aplicações.
-Chamados [#11](https://github.com/totvs/tds-eclipse/issues/11) e [#12](https://github.com/totvs/tds-eclipse/issues/12).
+Chamados #11 e #12.
 
+```advpl
+main funcion xxxx()
 
+  local a := 10
+```
