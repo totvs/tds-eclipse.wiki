@@ -37,7 +37,7 @@ Essa visão permite você registrar, editar e usar servidores Protheus, Logix e 
 O menu de contexto esta associado ao tipo de elemento e pode conter as ações:
 
 | Ação | Descrição |
-| -----| --------- |
+| ---- | --------- |
 | Novo Grupo | Cria um elemento na árvore que agrupa servidores, tipo uma pasta. |
 | Novo Servidor | Aciona o assistente para registro de servidors. |
 | Conectar | Efetua uma conexão ao servidor selecionado e ambiente indicado. |
