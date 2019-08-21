@@ -1,6 +1,3 @@
-# TDS: Operações Básicas
-------------------------------------------------------------
-
 ## Instalação e Inicialização
 
 1. Obtenha e instale a plataforma [Eclipse](https://www.eclipse.org/downloads/packages/), dando preferência a sua versão mais recente.
