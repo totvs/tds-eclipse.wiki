@@ -1,7 +1,4 @@
-# TDS: Conceitos
-------------------------------------------------------------
-
-O **TDS** foi construído para extender a plataforma [Eclipse](http://www.eclipse.org), que é uma plataforma de uso geral, configurável e extensível. Caso você já tenha familiaridade com o Eclipse (ou versões anteriores do **TDS**), verá que o funcionamento é praticamente o mesmo de quando o utilizamos para desenvolvimento em Java ou outras linguagens suportadas.
+O **TDS** foi construído para estender a plataforma [Eclipse](http://www.eclipse.org), que é uma plataforma de uso geral, configurável e extensível. Caso você já tenha familiaridade com o Eclipse (ou versões anteriores do **TDS**), verá que o funcionamento é praticamente o mesmo de quando o utilizamos para desenvolvimento em Java ou outras linguagens suportadas.
 
 > Atentar que algumas informações disponíveis nesta documentação podem não existir ou ser diferentes no comportamento em algum detalhe, devido as especificidades do ambiente **Protheus** e linguagem de programação utilizada.
 
@@ -18,7 +15,7 @@ Você pode manter quantos espaços de trabalho desejar, organizando seus trabalh
 
 ## Recurso
 
-Denominação genérica para uma entrada do sistema de arquivos, ou seja, uma pasta ou arquivo. _Projeto_ é uma pasta, normalmente de primeiro nível (logo abaixo da área de trabalho) e possue algumas caracteristicas especificas.
+Denominação genérica para uma entrada do sistema de arquivos, ou seja, uma pasta ou arquivo. _Projeto_ é uma pasta, normalmente de primeiro nível (logo abaixo da área de trabalho) e possui algumas características especificas.
 
 ## Projeto
 
@@ -32,7 +29,7 @@ O menu de contexto esta associado a um elemento do diálogo (a grosso modo, tela
 
 Os adicionais (_plugins_), são pacotes de softwares que estendem as funcionalidades já existente ou adicionam novas funcionalidades no _Eclipse_.
 
-## Eclipse (janela princial)
+## Eclipse (janela principal)
 ![Janela Principal](images/janela_principal.png "Janela Principal")
 
 ### Menu e Barra de Ferramentas Principal
@@ -40,9 +37,9 @@ Os adicionais (_plugins_), são pacotes de softwares que estendem as funcionalid
 
 Na parte superior da janela principal, você tem várias opções de menu, que dão acesso as principais funcionalidades do _Eclipse_ e logo abaixo a barra de ferramentas, que lhe dará acesso as funcionalidades mais utilizadas e esta pode variar bastante dependendo do contexto em que você se encontra.
 
-Na barra de ferramnetas, há um caixa de entrada de dados denominada `Acesso Rápido` (A), que permite acessar qualquer operação, visão ou perspectiva de forma bastante eficiente.
+Na barra de ferramentas, há um caixa de entrada de dados denominada `Acesso Rápido` (A), que permite acessar qualquer operação, visão ou perspectiva de forma bastante eficiente.
 
-Sugerimos que você abra cada um dos menus e leia as opções oferecidas de forma a familizar-se com elas e seus termos, mas sem acionar nenhuma opção apresentada. Sobre a barra de ferramentas, passeie com o _mouse_ sobre ele e veja as dicas associadas.
+Sugerimos que você abra cada um dos menus e leia as opções oferecidas de forma a familiarizar-se com elas e seus termos, mas sem acionar nenhuma opção apresentada. Sobre a barra de ferramentas, passeie com o _mouse_ sobre ele e veja as dicas associadas.
 
 ### Barra de Status
 ![Barra de Status](images/janela_principal_status.png "Barra de Status")
@@ -72,7 +69,7 @@ Todas as visões são acopláveis, ou seja, você pode arrastá-las pelo título
 
 ### Identificação
 
-No topo da visão, você tem a identificação ou título (A) dela e do lado direito uma botoneira, também denominada `Barra de Ferramentas da Visão` (B), que também pode aparecer abaixo da identificação.
+No topo da visão, você tem a identificação ou título (A) dela e do lado direito uma botoeira, também denominada `Barra de Ferramentas da Visão` (B), que também pode aparecer abaixo da identificação.
 
 ### Barra de Ferramentas da Visão
 
@@ -119,4 +116,4 @@ Em muitos procedimentos a plataforma _Eclipse_, assim como os adicionais *TDS*, 
 ## Árvore de Navegação
 ![Navegação](images/janela_principal_navegacao.png "Árvore de Navegação")
 
-No _Eclipse_ é bastante comum você encontrar árvores de navegação. Essas árvores, agrupam dados que tenham relevância em si e permitem acesso a operações ou diálogos mais específicos. Por exemplo, a ávore de navegação de projetos (A), permiti acesso as pastas e arquivos, assim como operações especificas ao tipo de recurso (B, menu de contexto associada a pasta). 
+No _Eclipse_ é bastante comum você encontrar árvores de navegação. Essas árvores, agrupam dados que tenham relevância em si e permitem acesso a operações ou diálogos mais específicos. Por exemplo, a árvore de navegação de projetos (A), permiti acesso as pastas e arquivos, assim como operações especificas ao tipo de recurso (B, menu de contexto associada a pasta). 
