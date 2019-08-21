@@ -6,7 +6,7 @@ O adicional **TOTVS Developer Studio**, é um conjunto de aplicações e ferrame
 
 Desenvolvedores de produtos TOTVS, que utilizem uma ou mais das linguagens de programação suportadas pela plataforma **Protheus**.
 
-* AdvPL, AdvPL-asp e suas variantes
+* Adv/PL, Adv/PL-asp e suas variantes
 * 4GL (planejamento)
 
 ## Requisitos
@@ -23,7 +23,7 @@ O **TDS** pode ser utilizado nos sistemas operacionais:
 
 * Microsoft Windows
 * Linux
-* MACOS 
+* MAC/OS 
 
 > Verifique a lista de [Plataformas Homologadas](http://tdn.totvs.com/x/MQW-Ag).
 
@@ -31,7 +31,7 @@ O **TDS** pode ser utilizado nos sistemas operacionais:
 
 O **TDS** pode ser utilizado nas plataformas (servidores) **Protheus** com suporte a:
 
-* AdvPL, versão 7.00.101202A ou superior, de acordo com o sistema operacional em uso
+* Adv/PL, versão 7.00.101202A ou superior, de acordo com o sistema operacional em uso
 * 4GL, versão 7.00.101202A ou superior, de acordo com o sistema operacional em uso
 
 > Verifique a lista de [Plataformas Homologadas](http://tdn.totvs.com/x/MQW-Ag).
@@ -42,11 +42,11 @@ O **TDS** pode ser utilizado nas plataformas (servidores) **Protheus** com supor
 * Auto complemento
 * Amostras de código
 * Formatação de fontes
-* Comunicação baseada nos protocolos LSP e DAP
+* Comunicação baseada nos protocolos _LSP _e _DAP_
 * Compilação de fontes, pastas e da área de trabalho
-* Depuração de fontes (local e webApp).
+* Depuração de fontes (local e _webApp_).
 * Geração e aplicação de Pacotes de Atualização.
-* Deleção de fontes do _RPO_
+* Exclusão de fontes do _RPO_
 * Desfragmentação do _RPO_
 * Inspetor de objetos do _RPO_
 * Inspetor de funções do _RPO_
@@ -55,7 +55,7 @@ O **TDS** pode ser utilizado nas plataformas (servidores) **Protheus** com supor
 
 ## Guia Ultra Rápido e Simplificado
 
-> A lista de servidores de área de trabalhos com versões anteriores a 11.4 não são compativeis.
+> A lista de servidores de área de trabalhos com versões anteriores a 11.4 não são compatíveis.
 Processo de compatibilização planejado (chamados [#11](https://github.com/totvs/tds-eclipse/issues/11) e [#12](https://github.com/totvs/tds-eclipse/issues/12)).
 
 1. Obtenha e instale a plataforma [Eclipse](https://www.eclipse.org/downloads/packages/), dando preferência a sua versão mais recente.
@@ -72,10 +72,9 @@ Processo de compatibilização planejado (chamados [#11](https://github.com/totv
 
 Se você nunca usou o **TDS** ou o _Eclipse_, recomendamos os tópicos:
 
-* [Conceitos](conceitos.md)
 * [[Conceitos|conceitos]]
-* [Operações Básicas](operacoes_basicas.md)
-* [Preferências](preferencias.md)
+* [[Operações Básicas|operacoes-basicas]]
+* [[Preferências|Preferências]]
 
 ## Suporte
 
@@ -102,16 +101,17 @@ Leitura complementar: [Ajude-nos a ajudá-lo](ajude_nos_a_ajuda_lo.md)
 
 1. Efetue um _fork_ do repositório (Wiki)[https://github.com/totvs/tds-eclipse/wiki]
 2. Faça as edições que desejar
-3. Requisite a incoportação de suas edições
+3. Requisite a incorporação de suas edições
 
 Leitura complementar: [Fazendo _fork_](fork.md)
 
 ### Desenvolvimento
 
-1. Procure um incidente com que possa colaborar.\nCaso a sua colaboração não se enquadre em nenhum chamado, abra um descrevendo o que irá fazer.
+1. Procure um incidente com que possa colaborar.
+  Caso a sua colaboração não se enquadre em nenhum chamado, abra um descrevendo o que irá fazer.
 2. Efetue um _fork_ do repositório [fonte](https://github.com/totvs/tds-eclipse)
 3. Faça o desenvolvimento da nova funcionalidade ou a correção de um chamado
-4. Requisite a incoportação de suas edições
+4. Requisite a incorporação de suas edições
 
 > ATENÇÃO: Faça o _fork_ a partir do ramo no qual vai efetuar a correção ou do ramo `Desenv`, se for uma nova funcionalidade.
 > Fazendo assim, você agiliza o processo de revisão e incorporação.
@@ -120,6 +120,8 @@ Leitura complementar: [Fazendo _fork_](fork.md)
 
 ## Problemas Conhecidos
 
-1. Incompatibilidade da lista de servidores registrados no [TDS-VSCode](https://github.com/totvs/tds-vscode) ou em **TDS** anteriores a versão 11.4. Assim como, a lista de servidores do **TDS 11.4** também não é compátivel com essas aplicações.\nChamados (#11)[https://github.com/totvs/tds-eclipse/issues/11] e (#12)[https://github.com/totvs/tds-eclipse/issues/12]
+1. Incompatibilidade da lista de servidores registrados no [TDS-VSCode](https://github.com/totvs/tds-vscode) ou em **TDS** anteriores a versão 11.4. Assim como, a lista de servidores do **TDS 11.4** também não é compátivel com essas aplicações.
+
+> Chamados (#11)[https://github.com/totvs/tds-eclipse/issues/11] e (#12)[https://github.com/totvs/tds-eclipse/issues/12]
 
 
