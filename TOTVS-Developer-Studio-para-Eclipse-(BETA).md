@@ -73,7 +73,7 @@ Processo de compatibilização planejado (chamados [#11](https://github.com/totv
 Se você nunca usou o **TDS** ou o _Eclipse_, recomendamos os tópicos:
 
 * [[Conceitos|conceitos]]
-* [[Operações Básicas|operacoes-basicas]]
+* [[Operações Básicas]]
 * [[Preferências|Preferências]]
 
 ## Suporte
@@ -120,7 +120,7 @@ Leitura complementar: [Fazendo _fork_](fork.md)
 
 ## Problemas Conhecidos
 
-1. Incompatibilidade da lista de servidores registrados no [TDS-VSCode](https://github.com/totvs/tds-vscode) ou em **TDS** anteriores a versão 11.4. Assim como, a lista de servidores do **TDS 11.4** também não é compátivel com essas aplicações.
+1. Incompatibilidade da lista de servidores registrados no [TDS-VSCode](https://github.com/totvs/tds-vscode) ou em **TDS** anteriores a versão 11.4. Assim como, a lista de servidores do **TDS 11.4** também não é compatível com essas aplicações.
 
 > Chamados (#11)[https://github.com/totvs/tds-eclipse/issues/11] e (#12)[https://github.com/totvs/tds-eclipse/issues/12]
 
