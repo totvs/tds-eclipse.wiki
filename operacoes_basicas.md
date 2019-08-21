@@ -1,90 +1,88 @@
-# TDS: OperaÁıes B·sicas
+# TDS: Opera√ß√µes B√°sicas
 ------------------------------------------------------------
 
-## InstalaÁ„o e InicializaÁ„o
+## Instala√ß√£o e Inicializa√ß√£o
 
-
-![altText](f1.mp4 "title") 
-1. Obtenha e instale a plataforma [Eclipse](https://www.eclipse.org/downloads/packages/), dando preferÍncia a sua vers„o mais recente.
-2. Inicie o Eclipse e indique uma ·rea de trabalho.
-![¡rea de Trabalho](images/operacao_area_trabalho.png "¡rea de Trabalho")
-3. Acesse o `Gerenciador de AtualizaÁıes`, acionando o menu `Ajuda | Instalar novo software...`:
-![Gerenciador de AtualizaÁıes](images/operacao_instalacao.png "Gerenciador de AtualizaÁıes")
-4. No atributo `Work With` (A), informe o endereÁo do pacote. No nosso caso ser· [http://ds.totvs.com/updates/tds114], acione `ENTER` e apÛs alguns instantes, lhe ser· apresentada uma ·rvore de seleÁ„o(B). Selecione os adicionais desejados e avance seguindo as instruÁıes do assistente.
+1. Obtenha e instale a plataforma [Eclipse](https://www.eclipse.org/downloads/packages/), dando prefer√™ncia a sua vers√£o mais recente.
+2. Inicie o Eclipse e indique uma √°rea de trabalho.
+![√Årea de Trabalho](images/operacao_area_trabalho.png "√Årea de Trabalho")
+3. Acesse o `Gerenciador de Atualiza√ß√µes`, acionando o menu `Ajuda | Instalar novo software...`:
+![Gerenciador de Atualiza√ß√µes](images/operacao_instalacao.png "Gerenciador de Atualiza√ß√µes")
+4. No atributo `Work With` (A), informe o endere√ßo do pacote. No nosso caso ser√° [http://ds.totvs.com/updates/tds114], acione `ENTER` e ap√≥s alguns instantes, lhe ser√° apresentada uma √°rvore de sele√ß√£o(B). Selecione os adicionais desejados e avance seguindo as instru√ß√µes do assistente.
 
 ## Perspectivas
 
 Abra a perspectiva que melhor lhe atende no momento, acionando o menu `Janela | Perspectiva | Mostrar Perspectiva | Outra...`.
 ![Perspectiva](images/operacao_perspectiva.png "Perspectiva")
 
-No **TDS**, temos trÍs perspectivas que agrupam as visıes mais comuns a cada cen·rio de trabalho, a saber:
-* `Administrador (TOTVS)`, voltada para a administraÁ„o de servidores Protheus.
-* `An·lise de Perfil (TOTVS)`, voltada para a an·lise de perfis de execuÁ„o.
+No **TDS**, temos tr√™s perspectivas que agrupam as vis√µes mais comuns a cada cen√°rio de trabalho, a saber:
+* `Administrador (TOTVS)`, voltada para a administra√ß√£o de servidores Protheus.
+* `An√°lise de Perfil (TOTVS)`, voltada para a an√°lise de perfis de execu√ß√£o.
 * `Desenvolvedor (TOTVS)`, voltada para o desenvolvedor Protheus.
-* `Plataforma TOTVS`, reunue as funcionadades para administraÁ„o e desenvolvimento.
+* `Plataforma TOTVS`, reunue as funcionadades para administra√ß√£o e desenvolvimento.
 
-> Nesta documentaÁ„o, adotaremos a perspectiva `Plataforma TOTVS`.
-> VocÍ tambÈm pode acessar acionando o bot„o do lado esquerdo ao local destinado as perspectivas recentes (A) ou pelo `Acesso R·pido`, digitando `TOTVS` (B).
+> Nesta documenta√ß√£o, adotaremos a perspectiva `Plataforma TOTVS`.
+> Voc√™ tamb√©m pode acessar acionando o bot√£o do lado esquerdo ao local destinado as perspectivas recentes (A) ou pelo `Acesso R√°pido`, digitando `TOTVS` (B).
 ![Perspectiva](images/operacao_perspectiva_1.png "Perspectiva")
 
 ### Perspectiva `Plataforma TOTVS`
 ![Plataforma TOTVS](images/operacao_perspectiva_2.png "Plataforma TOTVS")
 
 ## Registros e Uso de Servidores
-![Vis„o Servidor](images/operacao_visao_server.png "Vis„o Servidor")
+![Vis√£o Servidor](images/operacao_visao_server.png "Vis√£o Servidor")
 
-Essa vis„o permite vocÍ registrar, editar e usar servidores Protheus, Logix e DBAccess. Na barra de ferramentas desta vis„o, vocÍ pode (na ordem dos botıes):
-* Ordenar em ordem alfabÈtica
-* Acionamento da vis„o `Monitor` do elemento selecionado
+Essa vis√£o permite voc√™ registrar, editar e usar servidores Protheus, Logix e DBAccess. Na barra de ferramentas desta vis√£o, voc√™ pode (na ordem dos bot√µes):
+* Ordenar em ordem alfab√©tica
+* Acionamento da vis√£o `Monitor` do elemento selecionado
 * Adicionar um grupo (pasta) 
 * Adicionar um servidor
 
-O menu de contexto esta associado ao tipo de elemento e pode conter as aÁıes:
+O menu de contexto esta associado ao tipo de elemento e pode conter as a√ß√µes:
 
-| AÁ„o | DescriÁ„o |
+| A√ß√£o | Descri√ß√£o |
 | -----| --------- |
-| Novo Grupo | Cria um elemento na ·rvore que agrupa servidores, tipo uma pasta. |
+| Novo Grupo | Cria um elemento na √°rvore que agrupa servidores, tipo uma pasta. |
 | Novo Servidor | Aciona o assistente para registro de servidors. |
-| Conectar | Efetua uma conex„o ao servidor selecionado e ambiente indicado. |
-| Desconectar | Desfaz a conex„o com o servidor selecionado. |
+| Conectar | Efetua uma conex√£o ao servidor selecionado e ambiente indicado. |
+| Desconectar | Desfaz a conex√£o com o servidor selecionado. |
 | Resgistar | Usado para adicionar um servidor _escravo_ como um servidor para uso. |
-| Editar | Aciona a ediÁ„o do elemeno. |
-| Remover | Remove o(s) elemento(s) selecionado(s). No caso de grupo, os seus elementos tambÈm ser„o removidos. |
-| Multi-ambiente | Permite selecionar em quais ambientes uma operaÁ„o ser· realizada. | 
-| Monitorar | Coloca o elemento sobre monitoramento, quando a opÁ„o de monitoramento autom·tico estiver desativado. | 
+| Editar | Aciona a edi√ß√£o do elemeno. |
+| Remover | Remove o(s) elemento(s) selecionado(s). No caso de grupo, os seus elementos tamb√©m ser√£o removidos. |
+| Multi-ambiente | Permite selecionar em quais ambientes uma opera√ß√£o ser√° realizada. | 
+| Monitorar | Coloca o elemento sobre monitoramento, quando a op√ß√£o de monitoramento autom√°tico estiver desativado. | 
 | Reiniciar | Reinicia o servidor. |
-| Parar | Para a execuÁ„o do servidor. |
-| Bloquear | Bloqueia novas conexıes ao servidor. |
-| Liberar | Libera novas conexıes ao servidor. |
-| Aplicar pacote | Aplica pacote de atualizaÁ„o ao(s) ambiente(s). |
-| Gerar pacote | Gera pacote de atualizaÁ„o do(s) ambiente(s). |
+| Parar | Para a execu√ß√£o do servidor. |
+| Bloquear | Bloqueia novas conex√µes ao servidor. |
+| Liberar | Libera novas conex√µes ao servidor. |
+| Aplicar pacote | Aplica pacote de atualiza√ß√£o ao(s) ambiente(s). |
+| Gerar pacote | Gera pacote de atualiza√ß√£o do(s) ambiente(s). |
 
-Leitura complementar: [PrivilÈgios](privilegios.md).
+Leitura complementar: [Privil√©gios](privilegios.md).
 
 ### Novo Servidor
 
-1. Acione o menu de contexto sobre o elemento `Servidores` da ·rvore de navegaÁ„o.
-2. Selecione o tipo de servidor a ser registrado/adicionado e avanÁe.
+1. Acione o menu de contexto sobre o elemento `Servidores` da √°rvore de navega√ß√£o.
+2. Selecione o tipo de servidor a ser registrado/adicionado e avan√ße.
 ![Novo Servidor](images/operacao_visao_server_novo_server.png "Novo Servidor")
-3. Informe os dados solicitados conforme o tipo de servidor. Avance atÈ completar todos os passos obrigatÛrios e finalize.
+3. Informe os dados solicitados conforme o tipo de servidor. Avance at√© completar todos os passos obrigat√≥rios e finalize.
 
-Nos tÛpicos sequintes, falaremos das particularidades de cada tipo suportado.
+Nos t√≥picos sequintes, falaremos das particularidades de cada tipo suportado.
 
 #### Servidor Protheus e Logix
 ![Servidor Protheus](images/operacao_visao_server_novo_server_1.png "Servidor Protheus")
-1. Informe no atributo `Smart Client` o caminho completo do execut·vel do _Smart Client_ que ser· utilizado por esse servidor. Ao finalizar o preenchimento, lhe ser· completado os demais atributos de acordo com o arquivo de configuraÁ„o do _Smart Client_. Confira e se necess·rio ajuste-os.
-2. Acione a aÁ„o `Validar` e se o atributo `Vers„o` for preenchido, finalize o assistente ou faÁa as correÁıes indicadas.
+1. Informe no atributo `Smart Client` o caminho completo do execut√°vel do _Smart Client_ que ser√° utilizado por esse servidor. Ao finalizar o preenchimento, lhe ser√° completado os demais atributos de acordo com o arquivo de configura√ß√£o do _Smart Client_. Confira e se necess√°rio ajuste-os.
+2. Acione a a√ß√£o `Validar` e se o atributo `Vers√£o` for preenchido, finalize o assistente ou fa√ßa as corre√ß√µes indicadas.
 
 ## Projetos
 
 
-## EdiÁ„o e CompilaÁ„o de Fontes
+## Edi√ß√£o e Compila√ß√£o de Fontes
 
-## EdiÁ„o e CompilaÁ„o de Recursos
+## Edi√ß√£o e Compila√ß√£o de Recursos
 
-> Recursos: È qualquer tipo de arquivo que n„o seja considerado um arquivo fonte das linguagens suportadas pelo Protheus.
+> Recursos: √© qualquer tipo de arquivo que n√£o seja considerado um arquivo fonte das linguagens suportadas pelo Protheus.
 
-## ExecuÁ„o
+## Execu√ß√£o
 
-## DepuraÁ„o
+## Depura√ß√£o
 

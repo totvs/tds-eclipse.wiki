@@ -1,12 +1,12 @@
-# TDS: Preferências
+# TDS: PreferÃªncias
 ------------------------------------------------------------
-### Notificações
+### NotificaÃ§Ãµes
 
-### Compilação
+### CompilaÃ§Ã£o
 
-### Chave de compilação
+### Chave de compilaÃ§Ã£o
 
-### Configurações de Depuração
+### ConfiguraÃ§Ãµes de DepuraÃ§Ã£o
 
 ### _RPO_
 
