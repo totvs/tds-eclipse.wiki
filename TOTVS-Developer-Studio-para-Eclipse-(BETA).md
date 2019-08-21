@@ -73,6 +73,7 @@ Processo de compatibilização planejado (chamados [#11](https://github.com/totv
 Se você nunca usou o **TDS** ou o _Eclipse_, recomendamos os tópicos:
 
 * [Conceitos](conceitos.md)
+* [Conceitos](conceitos.md)
 * [Operações Básicas](operacoes_basicas.md)
 * [Preferências](preferencias.md)
 
