@@ -128,7 +128,8 @@ Leitura complementar: [[Fazendo fork]]
 Chamados #11 e #12.
 
 ```advpl
-main funcion xxxx()
-
+main function xxxx()
   local a := 10
+  
+  return a * 20
 ```
