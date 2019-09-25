@@ -134,7 +134,7 @@ Você pode contribuir com o **TDS** de diversas formas. Escolha uma.
 
 ### Erros, falhas ou sugestões
 
-Caso encontre erros, comportamentos inesperados ou ainda tenha sugestões, entre em contato através de um chamado.
+Caso encontre erros, comportamentos inesperados ou tenha sugestões, entre em contato através de um chamado.
 Isso vale tanto para ocorrências nos adicionais do **TDS**, assim como na sua documentação.
 
 > [Abertura e acompanhamento de chamados](https://github.com/totvs/tds-eclipse/issues)
