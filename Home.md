@@ -96,8 +96,7 @@ Processo de compatibilização planejado (chamados [#11](https://github.com/totv
 3. Inicie o Eclipse e instale os adicionais necessários transferindo para sua estação e importando o arquivo [colaboratorSettings.p2f](colaboratorSettings.p2f)
 4. Instale a aplicação [Apache Maven Project](http://maven.apache.org/download.cgi), versão 3.6.2 (mínima) conforme o seu sistema operacional.
 5. Retorne ao Eclipse, acesse menu `Windows | Preferences` e na árvore de navegação, localize `Maven + Instalations...` e registre o Apache Maven Projeto instalado no passo anterior.
-6. Efetue um _fork_ do projeto [TDS-Eclipse](https://github.com/totvs/tds-eclipse).
-   **ATENÇÃO:** Faça o _fork_ a partir do ramo no qual vai efetuar a correção ou do ramo `desenv`, se for uma nova funcionalidade. Assim, você agiliza o processo de reincorporação.
+6. Efetue um _fork_ do projeto [TDS-Eclipse](https://github.com/totvs/tds-eclipse). Faça o _fork_ a partir do ramo no qual vai efetuar a correção ou do ramo `desenv`, se for uma nova funcionalidade. Assim, você agiliza o processo de reincorporação.
 7. Importe o projeto a partir do endereço do seu _fork_.
 9. Execute o lançador `br.com.totvs.tds.build`.
 10. Após a execução dos _scripts_ Maven, reconstrua todo os projetos acionando o menu `Project | Clean...`.
@@ -107,7 +106,7 @@ Processo de compatibilização planejado (chamados [#11](https://github.com/totv
 14. Ao terminar a sua colaboração, solicite a incorporação.
 
 > Veja outras formas de colaborar no tópico _Colaboração_ abaixo.
-> Leitura complementar: [[Fazendo fork], [Estrutura do TDS-Eclipse], [[Diretrizes de Desenvolvimento]]
+> Leitura complementar: [[Fazendo fork]], [[Estrutura do TDS-Eclipse]], [[Diretrizes de Desenvolvimento]]
 
 ## Conceitos
 
