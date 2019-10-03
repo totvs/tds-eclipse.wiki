@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?p2f version='1.0.0'?>
+<p2f version='1.0.0'>
+  <ius size='20'>
+    <iu id='org.eclipse.lsp4e.debug' name='Debug Adapter client for Eclipse IDE (Incubation)' version='0.10.0.201909031808'>
+      <repositories size='0'/>
+    </iu>
+    <iu id='jsonedit-feature.feature.group' name='JSON Editor Plugin' version='1.1.2'>
+      <repositories size='0'/>
+    </iu>
+    <iu id='org.eclipse.lsp4e' name='Language Server Protocol client for Eclipse IDE (Incubation)' version='0.11.0.201909090701'>
+      <repositories size='0'/>
+    </iu>
+    <iu id='org.eclipse.lsp4j.sdk.feature.group' name='LSP4J SDK' version='0.9.0.v20190926-0749'>
+      <repositories size='0'/>
+    </iu>
+    <iu id='org.eclipse.m2e.feature.feature.group' name='m2e - Maven Integration for Eclipse (includes Incubating components)' version='1.13.0.20190716-1624'>
+      <repositories size='0'/>
+    </iu>
+    <iu id='org.eclipse.m2e.logback.feature.feature.group' name='m2e - slf4j over logback logging (Optional)' version='1.13.0.20190716-1624'>
+      <repositories size='0'/>
+    </iu>
+    <iu id='org.sonatype.m2e.buildhelper.feature.feature.group' name='m2e connector for build-helper-maven-plugin' version='0.15.0.201207090124'>
+      <repositories size='0'/>
+    </iu>
+    <iu id='com.ianbrandt.tools.m2e.mdp.feature.feature.group' name='m2e connector for the Maven Dependency Plugin' version='0.0.4.201409291703'>
+      <repositories size='0'/>
+    </iu>
+    <iu id='org.eclipse.swtbot.forms.feature.group' name='SWTBot for Eclipse Forms Testing' version='2.9.0.201909110845'>
+      <repositories size='0'/>
+    </iu>
+    <iu id='org.eclipse.swtbot.eclipse.feature.group' name='SWTBot for Eclipse Testing' version='2.9.0.201909110845'>
+      <repositories size='0'/>
+    </iu>
+    <iu id='org.eclipse.swtbot.eclipse.gef.feature.group' name='SWTBot for GEF Testing' version='2.9.0.201909110845'>
+      <repositories size='0'/>
+    </iu>
+    <iu id='org.eclipse.swtbot.ide.feature.group' name='SWTBot IDE Features' version='2.9.0.201909110845'>
+      <repositories size='0'/>
+    </iu>
+    <iu id='org.eclipse.swtbot.eclipse.test.junit.feature.group' name='SWTBot JUnit Headless launchers for Eclipse' version='2.9.0.201909110845'>
+      <repositories size='0'/>
+    </iu>
+    <iu id='org.eclipse.swtbot.generator.feature.feature.group' name='SWTBot Test Recorder and Code Generator' version='2.9.0.201909110845'>
+      <repositories size='0'/>
+    </iu>
+    <iu id='org.eclipse.tm4e.feature.feature.group' name='TextMate Core' version='0.3.4.201909051118'>
+      <repositories size='0'/>
+    </iu>
+    <iu id='org.sonatype.tycho.m2e.feature.feature.group' name='Tycho Project Configurators' version='0.8.1.201704211436'>
+      <repositories size='0'/>
+    </iu>
+    <iu id='org.eclipse.wb.core.feature.feature.group' name='WindowBuilder Core' version='1.9.2.201812270937'>
+      <repositories size='0'/>
+    </iu>
+    <iu id='org.eclipse.wb.core.ui.feature.feature.group' name='WindowBuilder Core UI' version='1.9.2.201812270937'>
+      <repositories size='0'/>
+    </iu>
+    <iu id='org.eclipse.wb.layout.group.feature.feature.group' name='WindowBuilder GroupLayout Support' version='1.9.2.201812270937'>
+      <repositories size='0'/>
+    </iu>
+    <iu id='org.eclipse.wb.core.java.feature.feature.group' name='WindowBuilder Java Core' version='1.9.2.201812270937'>
+      <repositories size='0'/>
+    </iu>
+  </ius>
+</p2f>
