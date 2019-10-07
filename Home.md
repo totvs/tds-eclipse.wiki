@@ -30,7 +30,7 @@ O **TDS** pode ser utilizado nos sistemas operacionais:
 * Linux
 * MAC/OS 
 
-> Recomenda-se o uso de arquitetura 64.
+> Recomenda-se o uso de arquitetura 64 bits.
 
 ### Plataforma Protheus
 
@@ -59,7 +59,7 @@ O **TDS** pode ser utilizado nas plataformas **Protheus** com suporte a:
 * Monitoramento de servidores
 * Assistentes para geração de códigos
 * Integração com o dicionário de dados
-* E mais aquilo que você invertar e compartlhar com a comunidade
+* E mais aquilo que você inventar e compartlhar com a comunidade
 
 ## Guia Ultra Rápido e Simplificado 
 
@@ -170,3 +170,5 @@ Leitura complementar: [[Fazendo fork]], [[Estrutura do TDS-Eclipse]], [[Diretriz
 
 1. Incompatibilidade da lista de servidores registrados no [TDS-VSCode](https://github.com/totvs/tds-vscode) ou em **TDS** anteriores a versão 11.4. Assim como, a lista de servidores do **TDS 11.4** também não é compatível com essas aplicações.
 Chamados #11 e #12.
+
+2. Testes automatizados devem ser executados um a um.
